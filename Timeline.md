@@ -31,6 +31,8 @@ How Mools grew, based on the project's git history and [changelog](https://githu
 
 **[v1.1.0](https://github.com/maling-it/tools/releases/tag/v1.1.0): bulk tools.** Nine tools for working on many things at once: text transformer, file hasher, image converter, QR codes, file renamer, find and replace, data extractor, CSV splitter and text chunker. 115 tools in total.
 
+**[v1.2.0](https://github.com/maling-it/tools/releases/tag/v1.2.0): offline and hardened.** Mools can be installed as an app and works without a connection after the first visit. Tools can be starred as favorites. Playwright tests open every page on every pull request and block a broken deploy. The MCP server learned to stop runaway calls and to explain wrong arguments. The repository gained a contributing guide, a code of conduct, a security policy, an accessibility statement and support guide, a public project board with iterations, and a complete community standards checklist.
+
 ## After 1.1.0
 
 Release automation and signed tags, an MIT license, repository topics and organization properties, and an automated image optimization pull request that shrank the logo and screenshots by about 21% without changing a single pixel.
@@ -43,3 +45,4 @@ Release automation and signed tags, an MIT license, repository topics and organi
 | 0.5.0 | 59 | After the first big expansion |
 | 1.0.0 | 106 | Agents, AI tools, new UI |
 | 1.1.0 | 115 | Bulk tools |
+| 1.2.0 | 115 | Offline, favorites, browser tests, hardened MCP server |

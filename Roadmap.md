@@ -22,19 +22,19 @@ The board also groups work into two-week iterations. They are planning slots, no
 
 | Iteration | Dates | Focus | Cards |
 | --- | --- | --- | --- |
-| Iteration 4 | 9 to 22 November 2026 | 1.2.0 | #4, #5, #6, #18 (done), #19 release, #17 image optimization (in review) |
+| Iteration 4 | 9 to 22 November 2026 | 1.2.0 (released) | #4, #5, #6, #18 and #19 (all done), #17 image optimization (in review) |
 | Iteration 5 | 23 November to 6 December 2026 | Quality and fixes | #20 regex freeze, #7 accessibility, #21 agent tool messages, #8 performance |
 | Iteration 6 | 7 to 20 December 2026 | Publish and docs | #9 npm package, #10 wiki catalog |
 | No iteration yet | | Later | #12 custom domain, #11 Indonesian UI, #13 tool ideas |
 
-## Now: milestone 1.2.0
+## Done: milestone 1.2.0
 
-Making Mools feel like an app, and making sure it keeps working. **All three are merged**, together with a hardening of the MCP server ([#18](https://github.com/maling-it/tools/pull/18)). Only the release itself is left.
+Making Mools feel like an app, and making sure it keeps working. **Done and released** as [1.2.0](https://github.com/maling-it/tools/releases/tag/v1.2.0), together with a hardening of the MCP server ([#18](https://github.com/maling-it/tools/pull/18)).
 
 - [x] [#4 Make Mools installable and usable offline (PWA)](https://github.com/maling-it/tools/issues/4): a manifest and a service worker, so every page opens offline after one visit.
 - [x] [#5 Favorites for tools](https://github.com/maling-it/tools/issues/5): star the tools you use most and find them first.
 - [x] [#6 Run a browser smoke test in CI](https://github.com/maling-it/tools/issues/6): open every page automatically and block the deploy when one breaks.
-- [ ] [#19 Release 1.2.0](https://github.com/maling-it/tools/issues/19): changelog, version, signed tag and the release workflow.
+- [x] [#19 Release 1.2.0](https://github.com/maling-it/tools/issues/19): changelog, version, signed tag and the release workflow.
 
 ## Next: milestone 1.3.0
 
@@ -57,7 +57,7 @@ Changes that move URLs belong in a major version.
 
 ## Already shipped
 
-See the [[Timeline]] and the [changelog](https://github.com/maling-it/tools/blob/master/CHANGELOG.md). The newest version is [1.1.0](https://github.com/maling-it/tools/releases/tag/v1.1.0) with 115 tools, agent support and bulk tools.
+See the [[Timeline]] and the [changelog](https://github.com/maling-it/tools/blob/master/CHANGELOG.md). The newest version is [1.2.0](https://github.com/maling-it/tools/releases/tag/v1.2.0): the same 115 tools, now installable and usable offline, with favorites, browser tests, a hardened MCP server and a complete set of community files.
 
 ## How the roadmap is kept up to date
 
