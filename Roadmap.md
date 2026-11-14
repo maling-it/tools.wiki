@@ -10,7 +10,7 @@ Mools is built in bursts by a small team, so the roadmap uses **themes and versi
 
 | Wiki | Board column | Meaning |
 | --- | --- | --- |
-| Now | Ready | Next piece of work, in milestone 1.2.0 |
+| Now | Ready | The next piece of work. Milestone 1.2.0 is finished except for the release |
 | Next | Backlog, milestone 1.3.0 | Planned after "Now" |
 | Later | Backlog, milestone 2.0.0 or none | Bigger changes and ideas |
 
@@ -18,11 +18,12 @@ Priority (P1, P2) and size (XS to XL) on the board are rough guesses, not promis
 
 ## Now: milestone 1.2.0
 
-Making Mools feel like an app, and making sure it keeps working. **All three are merged** and waiting for the 1.2.0 release.
+Making Mools feel like an app, and making sure it keeps working. **All three are merged**, together with a hardening of the MCP server ([#18](https://github.com/maling-it/tools/pull/18)). Only the release itself is left.
 
 - [x] [#4 Make Mools installable and usable offline (PWA)](https://github.com/maling-it/tools/issues/4): a manifest and a service worker, so every page opens offline after one visit.
 - [x] [#5 Favorites for tools](https://github.com/maling-it/tools/issues/5): star the tools you use most and find them first.
 - [x] [#6 Run a browser smoke test in CI](https://github.com/maling-it/tools/issues/6): open every page automatically and block the deploy when one breaks.
+- [ ] [#19 Release 1.2.0](https://github.com/maling-it/tools/issues/19): changelog, version, signed tag and the release workflow.
 
 ## Next: milestone 1.3.0
 
@@ -32,6 +33,8 @@ Quality and reach.
 - [ ] [#8 Performance budget and bundle audit](https://github.com/maling-it/tools/issues/8): keep pages fast as the tool count grows.
 - [ ] [#9 Publish the MCP server to npm](https://github.com/maling-it/tools/issues/9): `npx mools-mcp` instead of cloning the repository.
 - [ ] [#10 Regenerate the wiki Tool Catalog on release](https://github.com/maling-it/tools/issues/10): so the catalog never goes stale.
+- [ ] [#20 Stop catastrophic regular expressions from freezing the web tools](https://github.com/maling-it/tools/issues/20): found while testing the MCP server, which already stops such calls.
+- [ ] [#21 Friendlier empty and error results in agent tools](https://github.com/maling-it/tools/issues/21)
 
 ## Later: milestone 2.0.0 and ideas
 
