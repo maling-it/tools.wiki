@@ -14,6 +14,7 @@ Right now Mools has **115 tools in 10 categories**, from a JSON formatter to a b
 | --- | --- |
 | Know why this project exists | [[The Story]] |
 | See how it grew, version by version | [[Timeline]] |
+| See what is planned | [[Roadmap]] |
 | Browse every tool | [[Tool Catalog]] |
 | Understand how it is built | [[Architecture]] |
 | Add your own tool | [[Adding a Tool]] |

@@ -101,6 +101,6 @@ The first release tags were created without signatures. GitHub's vigilant mode f
 
 ## Where it goes next
 
-Mools has no fixed roadmap. The honest plan is the original one: build whatever is missing from my own workflow, and whatever people ask for. If you miss a tool, [ask for it](https://github.com/maling-it/tools/issues/new?template=tool_request.yml).
+Mools still has no deadlines. The plan is the original one: build whatever is missing from my own workflow, and whatever people ask for. What is lined up is written down on the [[Roadmap]], in themes instead of dates. If you miss a tool, [ask for it](https://github.com/maling-it/tools/issues/new?template=tool_request.yml).
 
 > Got a story of your own, such as the tool you use most or the bug you hit? Edit this page and add it.

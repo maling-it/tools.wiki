@@ -10,6 +10,10 @@ Use the [issue forms](https://github.com/maling-it/tools/issues/new/choose). The
 - **Tool request:** describe the problem and share an example input and output.
 - **Security problems:** please use a [private security advisory](https://github.com/maling-it/tools/security/advisories/new) instead of a public issue.
 
+## Pick something from the roadmap
+
+The [[Roadmap]] lists what is planned. Issues marked `good first issue` or `help wanted` are the best places to start; comment on one before you begin so work is not duplicated.
+
 ## Send a pull request
 
 1. Fork the repository and create a branch.
