@@ -16,6 +16,17 @@ Mools is built in bursts by a small team, so the roadmap uses **themes and versi
 
 Priority (P1, P2) and size (XS to XL) on the board are rough guesses, not promises.
 
+## Iterations
+
+The board also groups work into two-week iterations. They are planning slots, not promises: when a slot passes, unfinished cards simply move to the next one.
+
+| Iteration | Dates | Focus | Cards |
+| --- | --- | --- | --- |
+| Iteration 4 | 9 to 22 November 2026 | 1.2.0 | #4, #5, #6, #18 (done), #19 release, #17 image optimization (in review) |
+| Iteration 5 | 23 November to 6 December 2026 | Quality and fixes | #20 regex freeze, #7 accessibility, #21 agent tool messages, #8 performance |
+| Iteration 6 | 7 to 20 December 2026 | Publish and docs | #9 npm package, #10 wiki catalog |
+| No iteration yet | | Later | #12 custom domain, #11 Indonesian UI, #13 tool ideas |
+
 ## Now: milestone 1.2.0
 
 Making Mools feel like an app, and making sure it keeps working. **All three are merged**, together with a hardening of the MCP server ([#18](https://github.com/maling-it/tools/pull/18)). Only the release itself is left.
