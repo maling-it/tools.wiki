@@ -18,11 +18,11 @@ Priority (P1, P2) and size (XS to XL) on the board are rough guesses, not promis
 
 ## Now: milestone 1.2.0
 
-Making Mools feel like an app, and making sure it keeps working.
+Making Mools feel like an app, and making sure it keeps working. **All three are merged** and waiting for the 1.2.0 release.
 
-- [ ] [#4 Make Mools installable and usable offline (PWA)](https://github.com/maling-it/tools/issues/4): a manifest and a service worker, so every page opens offline after one visit.
-- [ ] [#5 Favorites for tools](https://github.com/maling-it/tools/issues/5): star the tools you use most and find them first.
-- [ ] [#6 Run a browser smoke test in CI](https://github.com/maling-it/tools/issues/6): open every page automatically and block the deploy when one breaks.
+- [x] [#4 Make Mools installable and usable offline (PWA)](https://github.com/maling-it/tools/issues/4): a manifest and a service worker, so every page opens offline after one visit.
+- [x] [#5 Favorites for tools](https://github.com/maling-it/tools/issues/5): star the tools you use most and find them first.
+- [x] [#6 Run a browser smoke test in CI](https://github.com/maling-it/tools/issues/6): open every page automatically and block the deploy when one breaks.
 
 ## Next: milestone 1.3.0
 
