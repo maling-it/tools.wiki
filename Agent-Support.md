@@ -34,6 +34,25 @@ The site has an **MCP Config Generator** tool that writes this snippet for Claud
 - **Prompts (24).** The prompt library as MCP prompts. Every `{{placeholder}}` becomes an optional argument.
 - **Resources.** `mools://catalog` lists the web tools and `mools://prompts` contains the prompt library.
 
+## Using the prompts in Claude Code
+
+Claude Code turns each MCP prompt into a slash command named `/mcp__mools__<prompt>`:
+
+```text
+/mcp__mools__fix-bug                 Claude asks for the symptom, what you expected and what happened
+/mcp__mools__security-audit login-endpoint
+/mcp__mools__commit-message
+```
+
+Claude Code passes **one word per argument**, so give a single word (or join words with hyphens) or leave the arguments out. A placeholder that stays open is listed at the end of the prompt ("Still open: ..."), and the model takes it from the conversation or asks you. For full sentences, ask Claude to call the `search_prompts` tool with a `values` object.
+
+## What results look like
+
+- Errors say what to fix, for example `The input is not valid JSON: ...` or `"kg" is not a length unit. Use one of: m, km, ...`.
+- A search without matches says so (`No email addresses found.`). Tools that return JSON lists return `[]`.
+- No tool answers with an empty response: the fallback is `(The result is empty.)`.
+- Arguments are checked against each tool's schema, and a call that runs for more than 15 seconds is stopped.
+
 ## Good to know
 
 - Everything runs locally. The server makes no network calls.
